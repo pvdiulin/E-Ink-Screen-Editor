@@ -1,0 +1,12 @@
+[package]
+name = "eink-simulator"
+version = "0.1.0"
+edition = "2021"
+description = "Native SDL2 simulator for an 800x480 monochrome E-Ink dashboard"
+
+[[bin]]
+name = "eink-simulator"
+path = "rust/src/main.rs"
+
+[dependencies]
+sdl2 = { version = "0.37", features = ["bundled"] }
